@@ -44,3 +44,4 @@ xcuserdata
 Example/Pods/
 
 *.orig
+.swiftpm
